@@ -14,6 +14,7 @@ GitHub Copilot, OpenCode and other tools that support the open
 | Skill | What it does |
 |---|---|
 | [**module-standards**](plugins/module-standards/README.md) | Audits a Magento or Mage-OS module against the Mage-OS extension standards (CI, PHPStan, PHPCS, tests, admin UX, security, documentation) and brings it up to that level, one area at a time. |
+| [**mage-os-migration**](plugins/mage-os-migration/README.md) | Moves a Magento Open Source store to Mage-OS on a local copy with the official script: what disappears and what is added, extension and patch compatibility, and a before/after comparison. |
 
 More skills are on the way. Have an idea for one? See
 [Contributing](#contributing).
@@ -26,7 +27,6 @@ overlap, then open a pull request.
 
 | Skill | What it would do |
 |---|---|
-| **mage-os-migration** | Move a store from Magento Open Source to Mage-OS: composer changes, a compatibility report for installed extensions, patches and a test plan. |
 | **store-upgrade** | Plan and carry out a Magento or Mage-OS version upgrade: risky extensions, overridden templates, conflicting plugins and preferences, and a test checklist. |
 | **extension-vetting** | Assess a third-party extension before installing it: code quality, callhome code, security, and conflicts with the extensions already installed. |
 | **store-performance** | Find what slows a store down: full page cache blockers, indexer and cron setup, Redis and OpenSearch configuration, heavy layout handles. |

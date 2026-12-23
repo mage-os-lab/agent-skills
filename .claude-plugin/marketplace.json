@@ -12,6 +12,11 @@
       "name": "module-standards",
       "source": "./plugins/module-standards",
       "description": "Audit a Magento or Mage-OS module against the Mage-OS standards and bring it up to that level"
+    },
+    {
+      "name": "mage-os-migration",
+      "source": "./plugins/mage-os-migration",
+      "description": "Move a Magento Open Source store to Mage-OS on a local copy, with a report of what changes and a before/after comparison"
     }
   ]
 }
