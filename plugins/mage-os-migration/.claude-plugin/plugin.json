@@ -1,0 +1,13 @@
+{
+  "name": "mage-os-migration",
+  "version": "1.0.0",
+  "description": "Move a Magento Open Source store to Mage-OS on a local copy: a report of what the switch removes and adds, the official migration script, and a before/after comparison.",
+  "author": {
+    "name": "Mage-OS",
+    "url": "https://mage-os.org"
+  },
+  "homepage": "https://github.com/mage-os-lab/agent-skills/tree/main/plugins/mage-os-migration",
+  "repository": "https://github.com/mage-os-lab/agent-skills",
+  "license": "OSL-3.0 OR AFL-3.0",
+  "keywords": ["magento", "mage-os", "magento2", "migration", "composer"]
+}
